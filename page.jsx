@@ -1,0 +1,1 @@
+export default function Page(){return <div>Collez ici votre composant React</div>;}
